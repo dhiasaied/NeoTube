@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTube - Musique</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="logo-container">
+                <button class="btn btn-link text-white me-3" title="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fab fa-youtube"></i> NeoTube
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Rechercher...">
+                <button class="search-btn" title="Rechercher">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i> Créer
+                </button>
+                <button class="btn btn-link text-white" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="btn btn-link text-white" id="openProfileModal" title="Profil utilisateur">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <a href="index.html" class="sidebar-item">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </a>
+        <a href="tendances.html" class="sidebar-item">
+            <i class="fas fa-fire"></i>
+            <span>Tendances</span>
+        </a>
+        <a href="musique.html" class="sidebar-item active">
+            <i class="fas fa-music"></i>
+            <span>Musique</span>
+        </a>
+        <a href="gaming.html" class="sidebar-item">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+        <a href="actualites.html" class="sidebar-item">
+            <i class="fas fa-newspaper"></i>
+            <span>Actualités</span>
+        </a>
+        <a href="sport.html" class="sidebar-item">
+            <i class="fas fa-trophy"></i>
+            <span>Sport</span>
+        </a>
+        <a href="historique.html" class="sidebar-item">
+            <i class="fas fa-history"></i>
+            <span>Historique</span>
+        </a>
+        <a href="watchlater.html" class="sidebar-item">
+            <i class="fas fa-clock"></i>
+            <span>À regarder plus tard</span>
+        </a>
+        <a href="liked.html" class="sidebar-item">
+            <i class="fas fa-thumbs-up"></i>
+            <span>Vidéos "J'aime"</span>
+        </a>
+    </nav>
+
+    <!-- Tags -->
+    <div class="tags-container">
+        <div class="tag active">Musique</div>
+        <div class="tag">Pop</div>
+        <div class="tag">Hip-Hop</div>
+        <div class="tag">Rock</div>
+        <div class="tag">Électro</div>
+        <div class="tag">Jazz</div>
+        <div class="tag">Classique</div>
+        <div class="tag">R&B</div>
+        <div class="tag">Reggae</div>
+        <div class="tag">Country</div>
+        <div class="tag">Latino</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="video-grid">
+            <!-- Video Card 1: Pop Music -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-music video-thumbnail-center">
+                        <i class="fas fa-music video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">3:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Taylor Swift - "Midnight Rain" (Official Music Video)</h3>
+                    <div class="video-meta">15.2M vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">T</div>
+                        <div class="channel-name">Taylor Swift</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 2: Hip-Hop -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-hiphop video-thumbnail-center">
+                        <i class="fas fa-microphone video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">4:12</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Drake - "Rich Flex" ft. 21 Savage (Official Video)</h3>
+                    <div class="video-meta">8.7M vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">D</div>
+                        <div class="channel-name">Drake</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 3: Rock -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-rock video-thumbnail-center">
+                        <i class="fas fa-guitar video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">5:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Metallica - "Nothing Else Matters" (Live Performance)</h3>
+                    <div class="video-meta">12.5M vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">M</div>
+                        <div class="channel-name">Metallica</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 4: Electronic -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-electro video-thumbnail-center">
+                        <i class="fas fa-headphones video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">6:18</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Daft Punk - "Get Lucky" (Official Music Video)</h3>
+                    <div class="video-meta">25.8M vues • il y a 2 semaines</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">D</div>
+                        <div class="channel-name">Daft Punk</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 5: Jazz -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-jazz video-thumbnail-center">
+                        <i class="fas fa-saxophone video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">8:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Miles Davis - "So What" (Live at Newport)</h3>
+                    <div class="video-meta">3.2M vues • il y a 1 mois</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">M</div>
+                        <div class="channel-name">Miles Davis</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 6: Classical -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-classical video-thumbnail-center">
+                        <i class="fas fa-violin video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">12:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Beethoven - Symphony No. 9 (Ode to Joy)</h3>
+                    <div class="video-meta">7.8M vues • il y a 2 mois</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">B</div>
+                        <div class="channel-name">Berlin Philharmonic</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 7: R&B -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-rnb video-thumbnail-center">
+                        <i class="fas fa-heart video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">4:05</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">The Weeknd - "Blinding Lights" (Official Video)</h3>
+                    <div class="video-meta">18.9M vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">W</div>
+                        <div class="channel-name">The Weeknd</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 8: Reggae -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-reggae video-thumbnail-center">
+                        <i class="fas fa-leaf video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">5:22</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Bob Marley - "No Woman, No Cry" (Live)</h3>
+                    <div class="video-meta">9.4M vues • il y a 3 semaines</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">B</div>
+                        <div class="channel-name">Bob Marley</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 9: Country -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-country video-thumbnail-center">
+                        <i class="fas fa-guitar video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">3:55</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Luke Combs - "Beautiful Crazy" (Official Video)</h3>
+                    <div class="video-meta">6.1M vues • il y a 1 mois</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">L</div>
+                        <div class="channel-name">Luke Combs</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 10: Latin -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-latin video-thumbnail-center">
+                        <i class="fas fa-drum video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">4:18</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Shakira - "Hips Don't Lie" (Official Video)</h3>
+                    <div class="video-meta">22.3M vues • il y a 2 semaines</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Shakira</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 11: K-Pop -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-kpop video-thumbnail-center">
+                        <i class="fas fa-star video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">3:42</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">BTS - "Dynamite" (Official Music Video)</h3>
+                    <div class="video-meta">31.7M vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">B</div>
+                        <div class="channel-name">BTS</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 12: Indie -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-indie video-thumbnail-center">
+                        <i class="fas fa-compact-disc video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">4:33</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Arctic Monkeys - "Do I Wanna Know?" (Official Video)</h3>
+                    <div class="video-meta">14.6M vues • il y a 1 mois</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">A</div>
+                        <div class="channel-name">Arctic Monkeys</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Modal -->
+    <div class="demo-modal-overlay" id="profileModal" style="display:none;">
+      <div class="demo-modal-content">
+        <h4>Profil utilisateur</h4>
+        <form id="profileForm">
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-image"></i></span>
+            <input type="file" id="profileImage" accept="image/*" class="form-control" style="padding-left:38px;">
+            <div id="profileImagePreview" style="margin-top:10px;"></div>
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+            <input type="email" id="profileEmail" class="form-control" required placeholder="Email" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profilePassword" class="form-control" required placeholder="Mot de passe" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profileConfirmPassword" class="form-control" required placeholder="Confirmer le mot de passe" style="padding-left:38px;">
+          </div>
+          <button type="submit" class="action-btn w-100">Enregistrer</button>
+          <button type="button" class="btn btn-secondary mt-2 w-100" id="closeProfileModal">Annuler</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

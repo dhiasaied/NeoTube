@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTube - Sport</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="logo-container">
+                <button class="btn btn-link text-white me-3" title="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fab fa-youtube"></i> NeoTube
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Rechercher...">
+                <button class="search-btn" title="Rechercher">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i> Créer
+                </button>
+                <button class="btn btn-link text-white" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="btn btn-link text-white" id="openProfileModal" title="Profil utilisateur">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <a href="index.html" class="sidebar-item">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </a>
+        <a href="tendances.html" class="sidebar-item">
+            <i class="fas fa-fire"></i>
+            <span>Tendances</span>
+        </a>
+        <a href="musique.html" class="sidebar-item">
+            <i class="fas fa-music"></i>
+            <span>Musique</span>
+        </a>
+        <a href="gaming.html" class="sidebar-item">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+        <a href="actualites.html" class="sidebar-item">
+            <i class="fas fa-newspaper"></i>
+            <span>Actualités</span>
+        </a>
+        <a href="sport.html" class="sidebar-item active">
+            <i class="fas fa-trophy"></i>
+            <span>Sport</span>
+        </a>
+        <a href="historique.html" class="sidebar-item">
+            <i class="fas fa-history"></i>
+            <span>Historique</span>
+        </a>
+        <a href="watchlater.html" class="sidebar-item">
+            <i class="fas fa-clock"></i>
+            <span>À regarder plus tard</span>
+        </a>
+        <a href="liked.html" class="sidebar-item">
+            <i class="fas fa-thumbs-up"></i>
+            <span>Vidéos "J'aime"</span>
+        </a>
+    </nav>
+
+    <!-- Tags -->
+    <div class="tags-container">
+        <div class="tag active">Sport</div>
+        <div class="tag">Football</div>
+        <div class="tag">Basketball</div>
+        <div class="tag">Tennis</div>
+        <div class="tag">Formule 1</div>
+        <div class="tag">Rugby</div>
+        <div class="tag">Athlétisme</div>
+        <div class="tag">Boxe</div>
+        <div class="tag">Golf</div>
+        <div class="tag">Olympiques</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="sport-banner">
+            <div class="sport-banner-icon">
+                <i class="fas fa-trophy fa-2x" style="color:white;"></i>
+            </div>
+            <div>
+                <h1 class="sport-banner-title">Sport</h1>
+                <div class="sport-banner-subtitle">Les meilleurs moments sportifs, compétitions et actualités</div>
+            </div>
+        </section>
+        <div class="video-grid">
+            <!-- Video Card 1: Football -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-sport-news video-thumbnail-center">
+                        <i class="fas fa-futbol video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">LIVE</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">PSG vs Real Madrid - Champions League LIVE</h3>
+                    <div class="video-meta">125k vues • En direct</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">C</div>
+                        <div class="channel-name">Champions League</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 2: Basketball -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-basketball video-thumbnail-center">
+                        <i class="fas fa-basketball-ball video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">12:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">NBA Highlights - Lakers vs Warriors</h3>
+                    <div class="video-meta">890k vues • il y a 2 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">N</div>
+                        <div class="channel-name">NBA Official</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 3: Tennis -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-tennis video-thumbnail-center">
+                        <i class="fas fa-table-tennis video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">8:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Djokovic vs Nadal - Roland Garros 2024</h3>
+                    <div class="video-meta">1.2M vues • il y a 1 jour</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">R</div>
+                        <div class="channel-name">Roland Garros</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 4: Formula 1 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-f1 video-thumbnail-center">
+                        <i class="fas fa-car video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">15:20</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">F1 - Grand Prix de Monaco 2024</h3>
+                    <div class="video-meta">2.1M vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">F</div>
+                        <div class="channel-name">Formula 1</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 5: Rugby -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-rugby video-thumbnail-center">
+                        <i class="fas fa-football-ball video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">22:15</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Six Nations - France vs Angleterre</h3>
+                    <div class="video-meta">680k vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Six Nations</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 6: Athletics -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-athletics video-thumbnail-center">
+                        <i class="fas fa-running video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">5:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Record du Monde - 100m Sprint</h3>
+                    <div class="video-meta">450k vues • il y a 2 semaines</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">A</div>
+                        <div class="channel-name">Athletics World</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 7: Boxing -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-boxing video-thumbnail-center">
+                        <i class="fas fa-fist-raised video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">18:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Combat de Boxe - Championnat du Monde</h3>
+                    <div class="video-meta">1.8M vues • il y a 1 jour</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">B</div>
+                        <div class="channel-name">Boxing Pro</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 8: Golf -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-golf video-thumbnail-center">
+                        <i class="fas fa-golf-ball video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">12:10</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Masters Tournament - Tiger Woods</h3>
+                    <div class="video-meta">320k vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">M</div>
+                        <div class="channel-name">Masters Golf</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 9: Olympics -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-olympics video-thumbnail-center">
+                        <i class="fas fa-medal video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">25:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Jeux Olympiques Paris 2024 - Préparation</h3>
+                    <div class="video-meta">890k vues • il y a 2 semaines</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">O</div>
+                        <div class="channel-name">Olympics 2024</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 10: Swimming -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-swimming video-thumbnail-center">
+                        <i class="fas fa-swimming-pool video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">8:20</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Natation - Championnat d'Europe</h3>
+                    <div class="video-meta">180k vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">N</div>
+                        <div class="channel-name">Swimming Europe</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 11: Cycling -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-cycling video-thumbnail-center">
+                        <i class="fas fa-bicycle video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">35:15</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Tour de France 2024 - Étape 1</h3>
+                    <div class="video-meta">420k vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">T</div>
+                        <div class="channel-name">Tour de France</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 12: Martial Arts -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-martial video-thumbnail-center">
+                        <i class="fas fa-user-ninja video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">14:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">UFC - Combat de Championnat</h3>
+                    <div class="video-meta">750k vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">U</div>
+                        <div class="channel-name">UFC Official</div>
+                    </div>
+                    <div class="like-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Modal -->
+    <div class="demo-modal-overlay" id="profileModal" style="display:none;">
+      <div class="demo-modal-content">
+        <h4>Profil utilisateur</h4>
+        <form id="profileForm">
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-image"></i></span>
+            <input type="file" id="profileImage" accept="image/*" class="form-control" style="padding-left:38px;">
+            <div id="profileImagePreview" style="margin-top:10px;"></div>
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+            <input type="email" id="profileEmail" class="form-control" required placeholder="Email" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profilePassword" class="form-control" required placeholder="Mot de passe" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profileConfirmPassword" class="form-control" required placeholder="Confirmer le mot de passe" style="padding-left:38px;">
+          </div>
+          <button type="submit" class="action-btn w-100">Enregistrer</button>
+          <button type="button" class="btn btn-secondary mt-2 w-100" id="closeProfileModal">Annuler</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

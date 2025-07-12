@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTube</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="logo-container">
+                <button class="btn btn-link text-white me-3" title="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fab fa-youtube"></i> NeoTube
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Rechercher...">
+                <button class="search-btn" title="Rechercher">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i> Créer
+                </button>
+                <button class="btn btn-link text-white" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <!-- Profile button -->
+                <button class="btn btn-link text-white" id="openProfileModal" title="Profil utilisateur">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <a href="index.html" class="sidebar-item active">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </a>
+        <a href="tendances.html" class="sidebar-item">
+            <i class="fas fa-fire"></i>
+            <span>Tendances</span>
+        </a>
+        <a href="musique.html" class="sidebar-item">
+            <i class="fas fa-music"></i>
+            <span>Musique</span>
+        </a>
+        <a href="gaming.html" class="sidebar-item">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+        <a href="actualites.html" class="sidebar-item">
+            <i class="fas fa-newspaper"></i>
+            <span>Actualités</span>
+        </a>
+        <a href="sport.html" class="sidebar-item">
+            <i class="fas fa-trophy"></i>
+            <span>Sport</span>
+        </a>
+        <a href="historique.html" class="sidebar-item">
+            <i class="fas fa-history"></i>
+            <span>Historique</span>
+        </a>
+        <a href="watchlater.html" class="sidebar-item">
+            <i class="fas fa-clock"></i>
+            <span>À regarder plus tard</span>
+        </a>
+        <a href="liked.html" class="sidebar-item">
+            <i class="fas fa-thumbs-up"></i>
+            <span>Vidéos "J'aime"</span>
+        </a>
+    </nav>
+
+    <!-- Tags -->
+    <div class="tags-container">
+        <div class="tag active">Tous</div>
+        <div class="tag">Musique</div>
+        <div class="tag">Hip-hop marocain</div>
+        <div class="tag">Mix</div>
+        <div class="tag">Albums</div>
+        <div class="tag">Pop latino</div>
+        <div class="tag">Électropop</div>
+        <div class="tag">En direct</div>
+        <div class="tag">Programmation</div>
+        <div class="tag">Comédies</div>
+        <div class="tag">Dance électro</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="video-grid">
+            <!-- Video Card 1 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-robot video-thumbnail-center">
+                        <i class="fas fa-robot video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">Sponsorisé</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Create AI Videos From Any Text Prompt You Can Imagine With VideoGen</h3>
+                    <div class="video-meta">Sponsorisé • Envato</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">E</div>
+                        <div class="channel-name">Envato</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 2 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-music video-thumbnail-center">
+                        <i class="fas fa-music video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">2:26</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Temps forts de NVIDIA Keynote et GTC Paris 2025
+                    </h3>
+                    <div class="video-meta">7,4k vues • il y a 1 jour</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">N</div>
+                        <div class="channel-name">NVIDIA</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 3 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-microphone video-thumbnail-center">
+                        <i class="fas fa-microphone video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">23:40</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Microsoft 365 Copilot is 15% off for eligible nonprofits
+                    </h3>
+                    <div class="video-meta">47k vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">M</div>
+                        <div class="channel-name">Microsoft</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 4 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-heart video-thumbnail-center">
+                        <i class="fas fa-heart video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">3:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Romantic Music Video - Love Song</h3>
+                    <div class="video-meta">123k vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">V</div>
+                        <div class="channel-name">VEVO</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 5 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-podcast video-thumbnail-center">
+                        <i class="fas fa-podcast video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">45:20</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Tech Talk Podcast - Latest Innovations</h3>
+                    <div class="video-meta">89k vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">T</div>
+                        <div class="channel-name">Tech Channel</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 6 -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-users video-thumbnail-center">
+                        <i class="fas fa-users video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">12:15</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">🌴 Reggae & Relaxation | High Grade Roots Edition
+                    </h3>
+                    <div class="video-meta">256k vues • il y a 5 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">H</div>
+                        <div class="channel-name">Hot Buds - Music</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 7: Développement Web -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-code video-thumbnail-center">
+                        <i class="fas fa-code video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">18:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Introduction au Développement Web Moderne</h3>
+                    <div class="video-meta">34k vues • il y a 4 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">D</div>
+                        <div class="channel-name">Web Dev Pro</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 8: Informatique de Gestion -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-database video-thumbnail-center">
+                        <i class="fas fa-database video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">27:10</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Gestion Informatique : Concepts et Pratiques</h3>
+                    <div class="video-meta">12k vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">G</div>
+                        <div class="channel-name">Gestion IT</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 9: Science & Espace -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-planet video-thumbnail-center">
+                        <i class="fas fa-rocket video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">9:50</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Voyage dans l'Espace : Les Dernières Découvertes</h3>
+                    <div class="video-meta">21k vues • il y a 6 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Science TV</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 10: Cuisine -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-cooking video-thumbnail-center">
+                        <i class="fas fa-utensils video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">15:05</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Recette Facile : Gâteau au Chocolat Fondant</h3>
+                    <div class="video-meta">67k vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">C</div>
+                        <div class="channel-name">Cuisine Facile</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 11: Voyage -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-travel video-thumbnail-center">
+                        <i class="fas fa-plane video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">21:40</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Top 10 Destinations à Visiter en 2024</h3>
+                    <div class="video-meta">98k vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">T</div>
+                        <div class="channel-name">Travel World</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 12: Animaux -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-animal video-thumbnail-center">
+                        <i class="fas fa-paw video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">7:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Les Animaux les Plus Mignons du Monde</h3>
+                    <div class="video-meta">150k vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">A</div>
+                        <div class="channel-name">Animal Planet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Modal -->
+    <div class="demo-modal-overlay" id="profileModal" style="display:none;">
+      <div class="demo-modal-content">
+        <h4>Profil utilisateur</h4>
+        <form id="profileForm">
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-image"></i></span>
+            <input type="file" id="profileImage" accept="image/*" class="form-control" style="padding-left:38px;">
+            <div id="profileImagePreview" style="margin-top:10px;"></div>
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+            <input type="email" id="profileEmail" class="form-control" required placeholder="Email" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profilePassword" class="form-control" required placeholder="Mot de passe" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profileConfirmPassword" class="form-control" required placeholder="Confirmer le mot de passe" style="padding-left:38px;">
+          </div>
+          <button type="submit" class="action-btn w-100">Enregistrer</button>
+          <button type="button" class="btn btn-secondary mt-2 w-100" id="closeProfileModal">Annuler</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

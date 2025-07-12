@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTube - Gaming</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="logo-container">
+                <button class="btn btn-link text-white me-3" title="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fab fa-youtube"></i> NeoTube
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Rechercher...">
+                <button class="search-btn" title="Rechercher">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i> Créer
+                </button>
+                <button class="btn btn-link text-white" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="btn btn-link text-white" id="openProfileModal" title="Profil utilisateur">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <a href="index.html" class="sidebar-item">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </a>
+        <a href="tendances.html" class="sidebar-item">
+            <i class="fas fa-fire"></i>
+            <span>Tendances</span>
+        </a>
+        <a href="musique.html" class="sidebar-item">
+            <i class="fas fa-music"></i>
+            <span>Musique</span>
+        </a>
+        <a href="gaming.html" class="sidebar-item active">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+        <a href="actualites.html" class="sidebar-item">
+            <i class="fas fa-newspaper"></i>
+            <span>Actualités</span>
+        </a>
+        <a href="sport.html" class="sidebar-item">
+            <i class="fas fa-trophy"></i>
+            <span>Sport</span>
+        </a>
+        <a href="historique.html" class="sidebar-item">
+            <i class="fas fa-history"></i>
+            <span>Historique</span>
+        </a>
+        <a href="watchlater.html" class="sidebar-item">
+            <i class="fas fa-clock"></i>
+            <span>À regarder plus tard</span>
+        </a>
+        <a href="liked.html" class="sidebar-item">
+            <i class="fas fa-thumbs-up"></i>
+            <span>Vidéos "J'aime"</span>
+        </a>
+    </nav>
+
+    <!-- Tags -->
+    <div class="tags-container">
+        <div class="tag active">Gaming</div>
+        <div class="tag">FPS</div>
+        <div class="tag">RPG</div>
+        <div class="tag">MOBA</div>
+        <div class="tag">Battle Royale</div>
+        <div class="tag">Strategy</div>
+        <div class="tag">Indie</div>
+        <div class="tag">Retro</div>
+        <div class="tag">Esports</div>
+        <div class="tag">Let's Play</div>
+        <div class="tag">Reviews</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Custom Gaming Header -->
+        <section class="gaming-header-section" style="background:#181818;padding:32px 0 16px 0;display:flex;align-items:center;gap:18px;">
+            <div style="background:#ff004f;width:56px;height:56px;display:flex;align-items:center;justify-content:center;border-radius:50%;">
+                <i class="fas fa-heart fa-2x" style="color:white;"></i>
+            </div>
+            <h1 style="color:white;font-size:2.5rem;font-weight:700;margin:0;">Gaming</h1>
+        </section>
+
+        <!-- Sélection Section -->
+        <section class="selection-section" style="background:#181818;padding:0 0 24px 0;">
+            <h2 style="color:white;font-size:1.3rem;font-weight:600;margin-bottom:12px;">Sélection</h2>
+            <div class="selection-cards" style="display:flex;gap:18px;overflow-x:auto;">
+                <!-- Card 1 -->
+                <div class="selection-card" style="background:#232323;border-radius:12px;overflow:hidden;min-width:340px;max-width:340px;">
+                    <div style="position:relative;">
+                        <img src="https://i.ytimg.com/vi/1/video1.jpg" alt="Tony Hawk" style="width:100%;height:180px;object-fit:cover;">
+                        <span style="position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,0.8);color:white;padding:2px 8px;border-radius:6px;font-size:0.95em;">1:38</span>
+                    </div>
+                    <div style="padding:12px;">
+                        <div style="color:white;font-weight:600;">Tony Hawk’s “Pro Skater” 3 + 4 | Launch Gameplay Trailer</div>
+                        <div style="color:#aaa;font-size:0.95em;">Tony Hawk's Pro Skater</div>
+                        <div style="color:#aaa;font-size:0.9em;">29 k vues • il y a 1 mois</div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="selection-card" style="background:#232323;border-radius:12px;overflow:hidden;min-width:340px;max-width:340px;">
+                    <div style="position:relative;">
+                        <img src="https://i.ytimg.com/vi/2/video2.jpg" alt="MALIKOS" style="width:100%;height:180px;object-fit:cover;">
+                        <span style="position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,0.8);color:white;padding:2px 8px;border-radius:6px;font-size:0.95em;">51:03</span>
+                    </div>
+                    <div style="padding:12px;">
+                        <div style="color:white;font-weight:600;">MALIKOS عزيزو 600 !</div>
+                        <div style="color:#aaa;font-size:0.95em;">Kick tn</div>
+                        <div style="color:#aaa;font-size:0.9em;">34 k vues • il y a 3 semaines</div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="selection-card" style="background:#232323;border-radius:12px;overflow:hidden;min-width:340px;max-width:340px;">
+                    <div style="position:relative;">
+                        <img src="https://i.ytimg.com/vi/3/video3.jpg" alt="MISSION SUICIDA" style="width:100%;height:180px;object-fit:cover;">
+                        <span style="position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,0.8);color:white;padding:2px 8px;border-radius:6px;font-size:0.95em;">49:16</span>
+                    </div>
+                    <div style="padding:12px;">
+                        <div style="color:white;font-weight:600;">MISSÃO SUICIDA NO CASSINO PROIBIDO! | COD...</div>
+                        <div style="color:#aaa;font-size:0.95em;">AlexinGame</div>
+                        <div style="color:#aaa;font-size:0.9em;">2,3 M de vues • il y a 3 mois</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top des jeux en direct Section -->
+        <section class="top-games-section" style="background:#181818;padding:0 0 32px 0;">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+                <div>
+                    <h2 style="color:white;font-size:1.3rem;font-weight:600;margin-bottom:0;">Top des jeux en direct</h2>
+                    <div style="color:#aaa;font-size:0.95em;">Générée automatiquement par YouTube</div>
+                </div>
+                <a href="#" style="color:#3ea6ff;font-size:1em;text-decoration:none;">Tout afficher</a>
+            </div>
+            <div class="top-games-cards">
+                <!-- Game Card 1 -->
+                <div class="game-card">
+                    <img src="https://static-cdn.jtvnw.net/ttv-boxart/21779-285x380.jpg" alt="League of Legends">
+                    <div>
+                        <div class="game-title">League of Legends</div>
+                        <div class="game-viewers">440 k spectateurs dans le monde</div>
+                    </div>
+                </div>
+                <!-- Game Card 2 -->
+                <div class="game-card">
+                    <img src="https://static-cdn.jtvnw.net/ttv-boxart/32399-285x380.jpg" alt="Roblox">
+                    <div>
+                        <div class="game-title">Roblox</div>
+                        <div class="game-viewers">82 k spectateurs dans le monde</div>
+                    </div>
+                </div>
+                <!-- Game Card 3 -->
+                <div class="game-card">
+                    <img src="https://static-cdn.jtvnw.net/ttv-boxart/32399-285x380.jpg" alt="Counter-Strike 2">
+                    <div>
+                        <div class="game-title">Counter-Strike 2</div>
+                        <div class="game-viewers">58 k spectateurs dans le monde</div>
+                    </div>
+                </div>
+                <!-- Game Card 4 -->
+                <div class="game-card">
+                    <img src="https://static-cdn.jtvnw.net/ttv-boxart/516575-285x380.jpg" alt="Garena Free Fire">
+                    <div>
+                        <div class="game-title">Garena Free Fire</div>
+                        <div class="game-viewers">55 k spectateurs dans le monde</div>
+                    </div>
+                </div>
+                <!-- Game Card 5 -->
+                <div class="game-card">
+                    <img src="https://static-cdn.jtvnw.net/ttv-boxart/512710-285x380.jpg" alt="Call of Duty: Warzone">
+                    <div>
+                        <div class="game-title">Call of Duty: Warzone</div>
+                        <div class="game-viewers">24 k spectateurs dans le monde</div>
+                    </div>
+                </div>
+                <!-- Game Card 6 (icon only) -->
+                <div class="game-card">
+                    <div class="game-card-icon"><i class="fas fa-gamepad fa-3x"></i></div>
+                    <div>
+                        <div class="game-title">Emissary Zero</div>
+                        <div class="game-viewers">23 k spectateurs dans le monde</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Profile Modal -->
+    <div class="demo-modal-overlay" id="profileModal" style="display:none;">
+      <div class="demo-modal-content">
+        <h4>Profil utilisateur</h4>
+        <form id="profileForm">
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-image"></i></span>
+            <input type="file" id="profileImage" accept="image/*" class="form-control" style="padding-left:38px;">
+            <div id="profileImagePreview" style="margin-top:10px;"></div>
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+            <input type="email" id="profileEmail" class="form-control" required placeholder="Email" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profilePassword" class="form-control" required placeholder="Mot de passe" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profileConfirmPassword" class="form-control" required placeholder="Confirmer le mot de passe" style="padding-left:38px;">
+          </div>
+          <button type="submit" class="action-btn w-100">Enregistrer</button>
+          <button type="button" class="btn btn-secondary mt-2 w-100" id="closeProfileModal">Annuler</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

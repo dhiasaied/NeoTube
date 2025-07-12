@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTube - Historique</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="logo-container">
+                <button class="btn btn-link text-white me-3" title="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fab fa-youtube"></i> NeoTube
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Rechercher...">
+                <button class="search-btn" title="Rechercher">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i> Créer
+                </button>
+                <button class="btn btn-link text-white" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="btn btn-link text-white" id="openProfileModal" title="Profil utilisateur">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <a href="index.html" class="sidebar-item">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </a>
+        <a href="tendances.html" class="sidebar-item">
+            <i class="fas fa-fire"></i>
+            <span>Tendances</span>
+        </a>
+        <a href="musique.html" class="sidebar-item">
+            <i class="fas fa-music"></i>
+            <span>Musique</span>
+        </a>
+        <a href="gaming.html" class="sidebar-item">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+        <a href="actualites.html" class="sidebar-item">
+            <i class="fas fa-newspaper"></i>
+            <span>Actualités</span>
+        </a>
+        <a href="sport.html" class="sidebar-item">
+            <i class="fas fa-trophy"></i>
+            <span>Sport</span>
+        </a>
+        <a href="historique.html" class="sidebar-item active">
+            <i class="fas fa-history"></i>
+            <span>Historique</span>
+        </a>
+        <a href="watchlater.html" class="sidebar-item">
+            <i class="fas fa-clock"></i>
+            <span>À regarder plus tard</span>
+        </a>
+        <a href="liked.html" class="sidebar-item">
+            <i class="fas fa-thumbs-up"></i>
+            <span>Vidéos "J'aime"</span>
+        </a>
+    </nav>
+
+    <!-- Tags -->
+    <div class="tags-container">
+        <div class="tag active">Historique</div>
+        <div class="tag">Aujourd'hui</div>
+        <div class="tag">Hier</div>
+        <div class="tag">Cette semaine</div>
+        <div class="tag">Ce mois</div>
+        <div class="tag">Recherches</div>
+        <div class="tag">Vidéos</div>
+        <div class="tag">Musique</div>
+        <div class="tag">Gaming</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="video-grid">
+            <!-- Video Card 1: Recently Watched -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Vidéo Regardée - Tutoriel JavaScript</h3>
+                    <div class="channel-name">JavaScript Pro</div>
+                    <div class="video-meta">Regardé le 12/06/2024 à 10:15</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 2: Music History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Écouté - "Blinding Lights" The Weeknd</h3>
+                    <div class="channel-name">The Weeknd</div>
+                    <div class="video-meta">Regardé le 11/06/2024 à 18:42</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 3: Gaming History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Minecraft Survival Guide</h3>
+                    <div class="channel-name">Minecraft Pro</div>
+                    <div class="video-meta">Regardé le 10/06/2024 à 21:03</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 4: News History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Actualités Technologiques</h3>
+                    <div class="channel-name">Tech News</div>
+                    <div class="video-meta">Regardé le 09/06/2024 à 14:27</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 5: Sports History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Résumé Match PSG</h3>
+                    <div class="channel-name">PSG Official</div>
+                    <div class="video-meta">Regardé le 08/06/2024 à 16:55</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 6: Cooking History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Recette Pizza Maison</h3>
+                    <div class="channel-name">Cuisine Facile</div>
+                    <div class="video-meta">Regardé le 07/06/2024 à 19:10</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 7: Travel History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Voyage au Japon</h3>
+                    <div class="channel-name">Travel World</div>
+                    <div class="video-meta">Regardé le 06/06/2024 à 13:22</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 8: Science History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Documentaire Espace</h3>
+                    <div class="channel-name">Science TV</div>
+                    <div class="video-meta">Regardé le 05/06/2024 à 22:40</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 9: Comedy History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Vidéos Drôles</h3>
+                    <div class="channel-name">Funny Moments</div>
+                    <div class="video-meta">Regardé le 04/06/2024 à 17:18</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 10: Education History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Cours Python Avancé</h3>
+                    <div class="channel-name">Python Master</div>
+                    <div class="video-meta">Regardé le 03/06/2024 à 20:05</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 11: Fitness History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Entraînement Musculation</h3>
+                    <div class="channel-name">Fitness Pro</div>
+                    <div class="video-meta">Regardé le 02/06/2024 à 11:50</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+            <!-- Video Card 12: Art History -->
+            <div class="video-card">
+                <div class="video-info">
+                    <h3 class="video-title">Regardé - Tutoriel Peinture</h3>
+                    <div class="channel-name">Art Studio</div>
+                    <div class="video-meta">Regardé le 01/06/2024 à 15:33</div>
+                    <button class="delete-btn">Supprimer</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Modal -->
+    <div class="demo-modal-overlay" id="profileModal" style="display:none;">
+      <div class="demo-modal-content">
+        <h4>Profil utilisateur</h4>
+        <form id="profileForm">
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-image"></i></span>
+            <input type="file" id="profileImage" accept="image/*" class="form-control" style="padding-left:38px;">
+            <div id="profileImagePreview" style="margin-top:10px;"></div>
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+            <input type="email" id="profileEmail" class="form-control" required placeholder="Email" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profilePassword" class="form-control" required placeholder="Mot de passe" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profileConfirmPassword" class="form-control" required placeholder="Confirmer le mot de passe" style="padding-left:38px;">
+          </div>
+          <button type="submit" class="action-btn w-100">Enregistrer</button>
+          <button type="button" class="btn btn-secondary mt-2 w-100" id="closeProfileModal">Annuler</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+    // Suppression dynamique des vidéos de l'historique
+    document.addEventListener('DOMContentLoaded', function() {
+        function checkEmptyHistory() {
+            const grid = document.querySelector('.video-grid');
+            if (!grid.querySelector('.video-card')) {
+                grid.innerHTML = '<div style="text-align:center;padding:40px 0;font-size:1.3em;color:#aaa;">Aucune vidéo dans l\'historique.</div>';
+            }
+        }
+        document.querySelectorAll('.delete-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const card = this.closest('.video-card');
+                card.remove();
+                checkEmptyHistory();
+            });
+        });
+    });
+    </script>
+</body>
+</html> 

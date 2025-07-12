@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTube - Tendances</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="logo-container">
+                <button class="btn btn-link text-white me-3" title="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fab fa-youtube"></i> NeoTube
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Rechercher...">
+                <button class="search-btn" title="Rechercher">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i> Créer
+                </button>
+                <button class="btn btn-link text-white" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="btn btn-link text-white" id="openProfileModal" title="Profil utilisateur">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <a href="index.html" class="sidebar-item">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </a>
+        <a href="tendances.html" class="sidebar-item active">
+            <i class="fas fa-fire"></i>
+            <span>Tendances</span>
+        </a>
+        <a href="musique.html" class="sidebar-item">
+            <i class="fas fa-music"></i>
+            <span>Musique</span>
+        </a>
+        <a href="gaming.html" class="sidebar-item">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+        <a href="actualites.html" class="sidebar-item">
+            <i class="fas fa-newspaper"></i>
+            <span>Actualités</span>
+        </a>
+        <a href="sport.html" class="sidebar-item">
+            <i class="fas fa-trophy"></i>
+            <span>Sport</span>
+        </a>
+        <a href="historique.html" class="sidebar-item">
+            <i class="fas fa-history"></i>
+            <span>Historique</span>
+        </a>
+        <a href="watchlater.html" class="sidebar-item">
+            <i class="fas fa-clock"></i>
+            <span>À regarder plus tard</span>
+        </a>
+        <a href="liked.html" class="sidebar-item">
+            <i class="fas fa-thumbs-up"></i>
+            <span>Vidéos "J'aime"</span>
+        </a>
+    </nav>
+
+    <!-- Tags -->
+    <div class="tags-container">
+        <div class="tag active">Tendances</div>
+        <div class="tag">Viral</div>
+        <div class="tag">Populaire</div>
+        <div class="tag">Nouveau</div>
+        <div class="tag">En direct</div>
+        <div class="tag">Breaking</div>
+        <div class="tag">Hot</div>
+        <div class="tag">Buzz</div>
+        <div class="tag">Top</div>
+        <div class="tag">Trending</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="video-grid">
+            <!-- Video Card 1: Viral TikTok -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-robot video-thumbnail-center">
+                        <i class="fas fa-video video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">0:15</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">TikTok Viral Challenge - Dance Challenge 2024</h3>
+                    <div class="video-meta">2.1M vues • il y a 2 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">T</div>
+                        <div class="channel-name">TikTok Trends</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 2: Breaking News -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-microphone video-thumbnail-center">
+                        <i class="fas fa-newspaper video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">LIVE</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">BREAKING NEWS - Dernières Actualités en Direct</h3>
+                    <div class="video-meta">45k vues • En direct</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">N</div>
+                        <div class="channel-name">News 24/7</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 3: Tech Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-code video-thumbnail-center">
+                        <i class="fas fa-microchip video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">8:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">ChatGPT-5 Révélé - Révolution IA 2024</h3>
+                    <div class="video-meta">890k vues • il y a 4 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">A</div>
+                        <div class="channel-name">AI Tech News</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 4: Music Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-music video-thumbnail-center">
+                        <i class="fas fa-music video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">3:22</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Nouveau Hit Viral - "Summer Vibes" 2024</h3>
+                    <div class="video-meta">1.5M vues • il y a 6 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">M</div>
+                        <div class="channel-name">Music Viral</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 5: Gaming Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-game video-thumbnail-center">
+                        <i class="fas fa-gamepad video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">12:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">GTA 6 Gameplay Leak - Premières Images</h3>
+                    <div class="video-meta">2.8M vues • il y a 8 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">G</div>
+                        <div class="channel-name">Gaming Leaks</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 6: Sports Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-sport video-thumbnail-center">
+                        <i class="fas fa-trophy video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">5:15</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">But Incroyable - Finale Champions League</h3>
+                    <div class="video-meta">3.2M vues • il y a 12 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Sports Highlights</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 7: Comedy Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-comedy video-thumbnail-center">
+                        <i class="fas fa-laugh video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">4:18</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Vidéo Drôle - Fails du Week-end</h3>
+                    <div class="video-meta">1.8M vues • il y a 1 jour</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">F</div>
+                        <div class="channel-name">Funny Moments</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 8: Food Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-cooking video-thumbnail-center">
+                        <i class="fas fa-utensils video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">6:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Recette TikTok - Pizza 5 Minutes</h3>
+                    <div class="video-meta">950k vues • il y a 1 jour</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">C</div>
+                        <div class="channel-name">Quick Recipes</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 9: Travel Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-travel video-thumbnail-center">
+                        <i class="fas fa-plane video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">15:20</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Voyage Secret - Destination Inconnue</h3>
+                    <div class="video-meta">670k vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">V</div>
+                        <div class="channel-name">Travel Secrets</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 10: Science Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-planet video-thumbnail-center">
+                        <i class="fas fa-atom video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">9:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Découverte Scientifique - Nouvelle Planète</h3>
+                    <div class="video-meta">420k vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Science Daily</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 11: Fashion Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-fashion video-thumbnail-center">
+                        <i class="fas fa-tshirt video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">7:12</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Fashion Week 2024 - Tendances Mode</h3>
+                    <div class="video-meta">780k vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">F</div>
+                        <div class="channel-name">Fashion Trends</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 12: Crypto Trend -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-crypto video-thumbnail-center">
+                        <i class="fas fa-bitcoin video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">11:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Bitcoin 100k$ - Analyse Crypto 2024</h3>
+                    <div class="video-meta">320k vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">C</div>
+                        <div class="channel-name">Crypto News</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Modal -->
+    <div class="demo-modal-overlay" id="profileModal" style="display:none;">
+      <div class="demo-modal-content">
+        <h4>Profil utilisateur</h4>
+        <form id="profileForm">
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-image"></i></span>
+            <input type="file" id="profileImage" accept="image/*" class="form-control" style="padding-left:38px;">
+            <div id="profileImagePreview" style="margin-top:10px;"></div>
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+            <input type="email" id="profileEmail" class="form-control" required placeholder="Email" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profilePassword" class="form-control" required placeholder="Mot de passe" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profileConfirmPassword" class="form-control" required placeholder="Confirmer le mot de passe" style="padding-left:38px;">
+          </div>
+          <button type="submit" class="action-btn w-100">Enregistrer</button>
+          <button type="button" class="btn btn-secondary mt-2 w-100" id="closeProfileModal">Annuler</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

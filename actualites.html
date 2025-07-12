@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTube - Actualités</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="d-flex align-items-center justify-content-between">
+            <div class="logo-container">
+                <button class="btn btn-link text-white me-3" title="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">
+                    <i class="fab fa-youtube"></i> NeoTube
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Rechercher...">
+                <button class="search-btn" title="Rechercher">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i> Créer
+                </button>
+                <button class="btn btn-link text-white" title="Notifications">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="btn btn-link text-white" id="openProfileModal" title="Profil utilisateur">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <a href="index.html" class="sidebar-item">
+            <i class="fas fa-home"></i>
+            <span>Accueil</span>
+        </a>
+        <a href="tendances.html" class="sidebar-item">
+            <i class="fas fa-fire"></i>
+            <span>Tendances</span>
+        </a>
+        <a href="musique.html" class="sidebar-item">
+            <i class="fas fa-music"></i>
+            <span>Musique</span>
+        </a>
+        <a href="gaming.html" class="sidebar-item">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+        </a>
+        <a href="actualites.html" class="sidebar-item active">
+            <i class="fas fa-newspaper"></i>
+            <span>Actualités</span>
+        </a>
+        <a href="sport.html" class="sidebar-item">
+            <i class="fas fa-trophy"></i>
+            <span>Sport</span>
+        </a>
+        <a href="historique.html" class="sidebar-item">
+            <i class="fas fa-history"></i>
+            <span>Historique</span>
+        </a>
+        <a href="watchlater.html" class="sidebar-item">
+            <i class="fas fa-clock"></i>
+            <span>À regarder plus tard</span>
+        </a>
+        <a href="liked.html" class="sidebar-item">
+            <i class="fas fa-thumbs-up"></i>
+            <span>Vidéos "J'aime"</span>
+        </a>
+    </nav>
+
+    <!-- Tags -->
+    <div class="tags-container">
+        <div class="tag active">Actualités</div>
+        <div class="tag">Politique</div>
+        <div class="tag">Économie</div>
+        <div class="tag">Technologie</div>
+        <div class="tag">Santé</div>
+        <div class="tag">Environnement</div>
+        <div class="tag">International</div>
+        <div class="tag">Société</div>
+        <div class="tag">Culture</div>
+        <div class="tag">Breaking</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="video-grid">
+            <!-- Video Card 1: Breaking News -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-breaking video-thumbnail-center">
+                        <i class="fas fa-exclamation-triangle video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">LIVE</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">BREAKING NEWS - Dernières Actualités en Direct</h3>
+                    <div class="video-meta">45k vues • En direct</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">N</div>
+                        <div class="channel-name">News 24/7</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 2: Politics -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-politics video-thumbnail-center">
+                        <i class="fas fa-landmark video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">12:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Élections 2024 - Analyse Politique</h3>
+                    <div class="video-meta">890k vues • il y a 4 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">P</div>
+                        <div class="channel-name">Politique Info</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 3: Economy -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-economy video-thumbnail-center">
+                        <i class="fas fa-chart-line video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">8:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Marchés Financiers - Analyse Économique</h3>
+                    <div class="video-meta">320k vues • il y a 6 heures</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">E</div>
+                        <div class="channel-name">Économie Plus</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 4: Technology -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-tech video-thumbnail-center">
+                        <i class="fas fa-microchip video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">15:20</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Intelligence Artificielle - Révolution Tech</h3>
+                    <div class="video-meta">1.2M vues • il y a 1 jour</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">T</div>
+                        <div class="channel-name">Tech News</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 5: Health -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-health video-thumbnail-center">
+                        <i class="fas fa-heartbeat video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">10:15</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Santé Publique - Nouvelles Découvertes</h3>
+                    <div class="video-meta">450k vues • il y a 2 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Santé Info</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 6: Environment -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-environment video-thumbnail-center">
+                        <i class="fas fa-leaf video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">18:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Changement Climatique - Rapport 2024</h3>
+                    <div class="video-meta">680k vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">E</div>
+                        <div class="channel-name">Environnement</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 7: International -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-international video-thumbnail-center">
+                        <i class="fas fa-globe video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">22:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Actualités Internationales - Résumé Hebdo</h3>
+                    <div class="video-meta">890k vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">I</div>
+                        <div class="channel-name">International News</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 8: Society -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-society video-thumbnail-center">
+                        <i class="fas fa-users video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">14:20</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Société - Mouvements Sociaux 2024</h3>
+                    <div class="video-meta">320k vues • il y a 4 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Société Plus</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 9: Culture -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-culture video-thumbnail-center">
+                        <i class="fas fa-palette video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">12:10</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Culture - Exposition d'Art Moderne</h3>
+                    <div class="video-meta">180k vues • il y a 5 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">C</div>
+                        <div class="channel-name">Culture News</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 10: Science -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-science video-thumbnail-center">
+                        <i class="fas fa-atom video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">16:45</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Découverte Scientifique - Nouvelle Planète</h3>
+                    <div class="video-meta">420k vues • il y a 1 semaine</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">S</div>
+                        <div class="channel-name">Science Daily</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 11: Education -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-education video-thumbnail-center">
+                        <i class="fas fa-graduation-cap video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">20:30</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Éducation - Réforme Scolaire 2024</h3>
+                    <div class="video-meta">250k vues • il y a 2 semaines</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">E</div>
+                        <div class="channel-name">Éducation Info</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Card 12: Crime -->
+            <div class="video-card">
+                <div class="video-thumbnail">
+                    <div class="bg-gradient-crime video-thumbnail-center">
+                        <i class="fas fa-shield-alt video-card-icon"></i>
+                    </div>
+                    <div class="video-duration">8:15</div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Justice - Affaire Criminelle Majeure</h3>
+                    <div class="video-meta">750k vues • il y a 3 jours</div>
+                    <div class="channel-info">
+                        <div class="channel-avatar">J</div>
+                        <div class="channel-name">Justice News</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Profile Modal -->
+    <div class="demo-modal-overlay" id="profileModal" style="display:none;">
+      <div class="demo-modal-content">
+        <h4>Profil utilisateur</h4>
+        <form id="profileForm">
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-image"></i></span>
+            <input type="file" id="profileImage" accept="image/*" class="form-control" style="padding-left:38px;">
+            <div id="profileImagePreview" style="margin-top:10px;"></div>
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+            <input type="email" id="profileEmail" class="form-control" required placeholder="Email" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profilePassword" class="form-control" required placeholder="Mot de passe" style="padding-left:38px;">
+          </div>
+          <div class="mb-3 input-icon-group">
+            <span class="input-icon"><i class="fas fa-lock"></i></span>
+            <input type="password" id="profileConfirmPassword" class="form-control" required placeholder="Confirmer le mot de passe" style="padding-left:38px;">
+          </div>
+          <button type="submit" class="action-btn w-100">Enregistrer</button>
+          <button type="button" class="btn btn-secondary mt-2 w-100" id="closeProfileModal">Annuler</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 
